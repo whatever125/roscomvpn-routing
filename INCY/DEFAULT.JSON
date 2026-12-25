@@ -12,7 +12,7 @@
   "DomesticDNSIP": "223.5.5.5",
   "Geoipurl": "http://91.132.161.163/geo/geoip.dat",
   "Geositeurl": "http://91.132.161.163/geo/geosite.dat",
-  "LastUpdated": "1798199993",
+  "LastUpdated": "1798218539",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181"
@@ -49,14 +49,28 @@
     "www.my.atb.su",
     "atb.su",
     "mobile.atb.su",
-    "ib.atb.su"
+    "ib.atb.su",
+    "vk.ru",
+    "vk.com",
+    "userapi.com",
+    "vkuser.net",
+    "vkuserphoto.ru",
+    "vkuservideo.ru",
+    "vkuserlive.net",
+    "vkvideo.ru",
+    "vkcdnservice.com",
+    "vk-cdn.net",
+    "vk-cdn.me",
+    "vk-portal.net",
+    "mvk.com"
   ],
   "ProxyIp": [
     "geoip:telegram",
     "10.8.1.2/32",
     "62.76.143.25/32",
     "62.76.120.27/32",
-    "178.248.232.151/32"
+    "178.248.232.151/32",
+    "95.142.192.0/20"
   ],
   "BlockSites": [
     "geosite:win-spy",
